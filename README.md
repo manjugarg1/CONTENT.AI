@@ -84,6 +84,18 @@ The generated content is subsequently reviewed by the Fact-Checking Agent agains
 
 *Note: The content above is an illustrative example, not a recorded output from an actual pipeline execution.*
 
+## Project Highlights
+
+- **Multi-Agent Orchestration:** Coordinates five specialized AI agents using LangGraph to automate the content generation and verification pipeline.
+- **Research-Driven Generation:** Uses Tavily Search API to gather relevant information and source evidence before generating content.
+- **LLM-Powered Content Creation:** Integrates Google Gemini through LangChain to generate three distinct content variations tailored to the target platform and audience.
+- **Automated Editorial Refinement:** Improves grammar, clarity, readability, and engagement while preserving the intended meaning.
+- **Evidence-Based Fact-Checking:** Evaluates factual claims against available research evidence and categorizes findings as VERIFIED, PARTIALLY VERIFIED, UNSUPPORTED, or CONTRADICTED.
+- **AI-Based Quality Evaluation:** Assesses relevance, readability, engagement, platform suitability, and factual reliability.
+- **Conditional Revision Workflow:** Uses evaluation feedback to trigger one additional content revision cycle when improvement is required.
+- **Semantic Retrieval Support:** Incorporates Sentence Transformers and FAISS for embedding-based similarity search and contextual information retrieval.
+- **Interactive Streamlit Dashboard:** Provides a user interface to review content variations, research sources, fact-checking reports, and evaluation results.
+
 ## Key Features
 
 - **Multi-Agent Architecture:** Five specialized AI agents collaborate through a coordinated workflow.
