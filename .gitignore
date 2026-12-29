@@ -1,0 +1,75 @@
+# Environment Variables and Secrets
+.env
+.env.*
+!.env.example
+
+# Python Virtual Environments
+.venv/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+*.log
+logs/
+
+# Runtime Files
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Cache and Temporary Files
+.cache/
+.tmp/
+.temp/
+
+# Build Outputs
+dist/
+build/
+coverage/
+*.egg-info/
+
+# Vector Stores and Local FAISS Data
+vectorstore/
+faiss/
+faiss_index/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE Files
+.vscode/
+.idea/
+
+# Streamlit Secrets
+.streamlit/secrets.toml
+
+# Generated Content (if locally generated)
+outputs/
+generated/
+
+# Test Artifacts
+.pytest_cache/
+test-results/
+htmlcov/
+.coverage
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Serialized Models and Local Data
+*.pkl
+*.pickle
+*.model
+
+# Miscellaneous
+*.bak
+*.swp
+
+

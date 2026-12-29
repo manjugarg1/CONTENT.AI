@@ -1,0 +1,11 @@
+langchain
+langgraph
+langchain-google-genai
+langchain-community
+langchain-core
+langchain-tavily
+tavily-python
+faiss-cpu
+sentence-transformers
+streamlit
+python-dotenv
