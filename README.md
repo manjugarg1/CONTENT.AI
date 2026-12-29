@@ -38,6 +38,51 @@ The CONTENT.AI interface provides an interactive dashboard for generating conten
 
 ![CONTENT.AI Dashboard](assets/content-ai-demo.png)
 
+## Demo Example
+
+### Input
+
+| Parameter | Value |
+|---|---|
+| Topic | Artificial Intelligence in Education |
+| Platform | LinkedIn |
+| Target Audience | Students and Educators |
+
+### Pipeline Execution
+
+```text
+Research Agent
+      ↓
+Writer Agent
+      ↓
+Editor Agent
+      ↓
+Fact-Checking Agent
+      ↓
+Evaluation Agent
+      ↓
+Final Content
+```
+
+### Generated Content (Illustrative Example)
+
+**Informative / Professional**
+
+Artificial Intelligence is transforming education by enabling personalized learning experiences, supporting educators, and improving access to educational resources. As AI continues to evolve, its responsible integration can help create more adaptive and inclusive learning environments.
+
+**Engaging / Conversational**
+
+What if learning could adapt to your needs instead of following the same path for everyone? AI is helping make personalized education more accessible, giving students new ways to learn and educators new ways to support them.
+
+**Creative / Attention-Grabbing**
+
+The future of education isn't one-size-fits-all. AI is opening the door to smarter learning experiences, personalized educational journeys, and new opportunities for students and teachers.
+
+### Verification and Evaluation
+
+The generated content is subsequently reviewed by the Fact-Checking Agent against available research evidence and assessed by the Evaluation Agent for relevance, readability, engagement, platform suitability, and factual reliability.
+
+*Note: The content above is an illustrative example, not a recorded output from an actual pipeline execution.*
 
 ## Key Features
 
