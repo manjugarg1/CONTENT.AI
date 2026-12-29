@@ -36,7 +36,9 @@ The system takes a topic, target platform, and audience as input and coordinates
 
 The CONTENT.AI interface provides an interactive dashboard for generating content, reviewing research sources, examining fact-checking results, and evaluating content quality.
 
-![CONTENT.AI Dashboard](assets/content-ai-demo.png)
+## Application Preview
+
+![CONTENT.AI Dashboard](./assets/content-ai-demo.png)
 
 ## Demo Example
 
