@@ -38,7 +38,7 @@ The CONTENT.AI interface provides an interactive dashboard for generating conten
 
 ## Application Preview
 
-![CONTENT.AI Dashboard](./assets/content-ai-demo.png)
+![CONTENT.AI Dashboard](https://raw.githubusercontent.com/manjugarg1/CONTENT.AI/main/assets/content-ai-demo.png)
 
 ## Demo Example
 
