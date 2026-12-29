@@ -32,6 +32,12 @@ The system takes a topic, target platform, and audience as input and coordinates
 - Introduce a feedback-driven revision cycle for content improvement.
 
 ---
+## Application Preview
+
+The CONTENT.AI interface provides an interactive dashboard for generating content, reviewing research sources, examining fact-checking results, and evaluating content quality.
+
+![CONTENT.AI Dashboard](assets/content-ai-demo.png)
+
 
 ## Key Features
 
